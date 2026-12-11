@@ -9,7 +9,7 @@ return {
 
     detect = {
         resources = { "qbx_core" },
-        excludes = { "zerodream_core" },
+        -- 不再排除 zerodream_core：它可以作为桥接层与 QBox 并行运行。
         priority = 60,
     },
 

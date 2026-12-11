@@ -10,8 +10,10 @@ return {
 
     detect = {
         resources = { "zerodream_core" },
-        -- 与既有逻辑保持一致：ZeroDream 作为原生优先实现，
-        -- 即使同时存在 es_extended / qbx_core 也应当被识别为 zd。
+        -- ZeroDream Core 既能独立运行，也能作为 ESX / QBCore / QBox 的桥接层并行运行。
+        -- 桥接时真正提供玩家与经济数据的是底层框架，因此这里排除它们：
+        -- 只有服务器上没有其它框架时，才会被面板识别为 zerodream。
+        excludes = { "es_extended", "qbx_core", "qb-core" },
         priority = 100,
     },
 

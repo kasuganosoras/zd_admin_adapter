@@ -9,7 +9,7 @@ return {
 
     detect = {
         resources = { "qb-core" },
-        excludes = { "zerodream_core", "qbx_core" },
+        excludes = { "qbx_core" },
         priority = 50,
     },
 
